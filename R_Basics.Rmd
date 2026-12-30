@@ -4,7 +4,11 @@ output: html_document
 date: "2026-12-30"
 ---
 
-```{r}
+```{r message=TRUE, warning=TRUE}
 Source("setup.R")
 ```
 
+```{r}
+data("penguins")
+penguins
+```
