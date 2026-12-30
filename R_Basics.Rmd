@@ -1,0 +1,10 @@
+---
+title: "Github R introduction"
+output: html_document
+date: "2026-12-30"
+---
+
+```{r}
+Source("setup.R")
+```
+
